@@ -112,12 +112,12 @@
 
 ---
 
-## 📈 GitHub 统计 (My GitHub Stats)
+<!--## 📈 GitHub 统计 (My GitHub Stats)
 <!-- 提示：只需将下方链接中的 "YOUR_GITHUB_USERNAME" 替换为你真实的 GitHub 用户名即可自动激活卡片 -->
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radial" alt="Haotian's GitHub stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radial" alt="Top Langs" />
-</p>
+</p>-->
 
 ---
 <p align="center">⭐️ Welcome to follow me and star my repositories! ⭐️</p>
