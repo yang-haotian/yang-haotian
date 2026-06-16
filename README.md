@@ -1,4 +1,5 @@
 # Hi there, I'm Haotian Yang (杨昊天) 👋
+[📄 Download Full CV (PDF)](https://github.com/yang-haotian/yang-haotian/blob/main/%E6%9D%A8%E6%98%8A%E5%A4%A9%E7%AE%80%E5%8E%86.pdf)
 
 <p align="center">
   <a href="mailto:yang.haotian@foxmail.com"><img src="https://img.shields.io/badge/Email-yang.haotian%40foxmail.com-blue?style=flat-square&logo=gmail" alt="Email"></a>
